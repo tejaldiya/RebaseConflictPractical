@@ -1,2 +1,1 @@
-# RebaseConflictPractical
-Git rebase conflict resolution practical
+Project: College Website - Remote developer update
